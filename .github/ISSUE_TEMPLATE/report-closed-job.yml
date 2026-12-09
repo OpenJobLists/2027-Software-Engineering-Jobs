@@ -1,0 +1,23 @@
+name: Report Closed Job
+description: Flag a listing that is no longer accepting applications
+title: "[Closed]: "
+labels: ["closed-job"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company Name
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: Job Title
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Broken or Closed URL
+    validations:
+      required: true
