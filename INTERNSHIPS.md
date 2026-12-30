@@ -1,14 +1,14 @@
 # 2027 US Software Engineering Jobs & Internships: US Internships
 
 <p align="center">
-  <img src="https://img.shields.io/badge/51%20US%20Jobs-2563EB?style=for-the-badge" alt="51 US Jobs">
+  <img src="https://img.shields.io/badge/53%20US%20Jobs-2563EB?style=for-the-badge" alt="53 US Jobs">
   <img src="https://img.shields.io/badge/Updated-2026--12--30-10B981?style=for-the-badge" alt="Updated 2026-12-30">
   <a href="https://corebox.fyi/go/job-autofill?s=2027-Software-Engineering-Jobs&utm_source=github&utm_medium=subpage_badge&utm_campaign=2027-Software-Engineering-Jobs&utm_content=internships">
     <img src="https://img.shields.io/badge/Chrome%20Extension-1--Click%20Autofill%20%26%20ATS%20Match-0B2299?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Job Autofill Chrome Extension">
   </a>
 </p>
 
-[Back to 2027 US Software Engineering Jobs & Internships](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:25 UTC*
+[Back to 2027 US Software Engineering Jobs & Internships](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:34 UTC*
 
 ---
 
@@ -48,9 +48,11 @@
 | <strong>Allen Control Systems</strong> | Systems Engineering Intern, 2027 | Austin, TX | - | <a href="https://jobs.ashbyhq.com/allen-control-systems/9945f76d-6d03-45f0-b431-fc69d31f5476/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 62d |
 | <strong>Garda Capital Partners</strong> | Software Engineer Intern (C#) | Wayzata, MN | - | <a href="https://job-boards.greenhouse.io/gardacp/jobs/6238021004"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 63d |
 | <strong>FSH</strong> | Engineer - Intern | Philadelphia, PA +1 | $10,000/mo | <a href="https://jobs.ashbyhq.com/FSH/baa9ae85-a578-4017-a41a-fc4999a4e077/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 71d |
+| <strong>Questanalytics</strong> | Software Engineer Intern - C#, ASP.NET - Summer 2027 in Kansas City | Overland Park, KS | - | <a href="https://jobs.lever.co/questanalytics/8e5758b7-6945-4c22-9f89-3d029ca9716f"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 76d |
 | <strong>Allen Control Systems</strong> | Technical Design Artist, Intern 2027 | Austin, TX | - | <a href="https://jobs.ashbyhq.com/allen-control-systems/476bf9ef-17f2-41fd-ae07-ba1090668677/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 78d |
 | <strong>Apex Technology Inc</strong> | Mission Integration Engineer Internship (Spring or Summer 2027) | Los Angeles, CA | $45/hr | <a href="https://jobs.ashbyhq.com/apex-technology-inc/be3c0535-d2e8-4129-855d-c79b23c0c68e/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 78d |
 | <strong>Mach9</strong> | Perception Intern | San Francisco, CA | - | <a href="https://jobs.ashbyhq.com/mach9/6189f940-38ab-4235-80fb-1dda13966435/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 82d |
+| <strong>Solopulseco</strong> | Software Engineer Intern/Co-op - Spring 2027 | Peachtree Corners, GA | - | <a href="https://jobs.lever.co/solopulseco/1b36afea-e8eb-4cea-a6e9-0afc384d06ef"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 83d |
 | <strong>Dryft</strong> | Member of Technical Staff Intern - US | San Francisco, CA | - | <a href="https://jobs.ashbyhq.com/dryft/d4c7d1cd-a4e3-440e-ad53-4dab3391d883/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 85d |
 | <strong>Base Power</strong> | Electrical Engineering Intern | Austin, TX +1 | - | <a href="https://jobs.ashbyhq.com/base-power/7284737d-7e04-43e0-af1f-858103f64e97/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 90d |
 | <strong>Base Power</strong> | Hardware Reliability & Test Engineering Intern | Austin, TX | - | <a href="https://jobs.ashbyhq.com/base-power/fbb553e1-5fb8-49a1-b5a5-9c7dde6b4406/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 90d |
