@@ -1,14 +1,14 @@
 # 2027 US Software Engineering Jobs & Internships: New Grad & Entry-Level (US)
 
 <p align="center">
-  <img src="https://img.shields.io/badge/11%20US%20Jobs-2563EB?style=for-the-badge" alt="11 US Jobs">
+  <img src="https://img.shields.io/badge/12%20US%20Jobs-2563EB?style=for-the-badge" alt="12 US Jobs">
   <img src="https://img.shields.io/badge/Updated-2026--12--30-10B981?style=for-the-badge" alt="Updated 2026-12-30">
   <a href="https://corebox.fyi/go/job-autofill?s=2027-Software-Engineering-Jobs&utm_source=github&utm_medium=subpage_badge&utm_campaign=2027-Software-Engineering-Jobs&utm_content=new_grad">
     <img src="https://img.shields.io/badge/Chrome%20Extension-1--Click%20Autofill%20%26%20ATS%20Match-0B2299?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Job Autofill Chrome Extension">
   </a>
 </p>
 
-[Back to 2027 US Software Engineering Jobs & Internships](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:25 UTC*
+[Back to 2027 US Software Engineering Jobs & Internships](README.md) · [Closed & Archived](ARCHIVE.md) · [All OpenJobLists Lists](https://github.com/OpenJobLists) · *Last synced: 2026-12-30 18:34 UTC*
 
 ---
 
@@ -17,6 +17,7 @@
 
 | Company | Position | Location | Salary | Apply | Age |
 |---|---|---|---|---|---|
+| <strong>Arch Solutions</strong> | Field Service Engineer (Imaging) - Level 1 | Oklahoma (Remote) | - | <a href="https://jobs.ashbyhq.com/arch-solutions/3084015b-4aeb-40f0-a69c-c579f6c44eca/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 20d |
 | <strong>Eyebot</strong> | Junior Vision Engineer | Boston, MA | - | <a href="https://jobs.ashbyhq.com/eyebot/77547a64-219f-4ed1-8aad-461021514cdc/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 26d |
 | <strong>Parallel</strong> | Early Career Software Engineer, Developer Experience | San Francisco, CA | $150k–$300k | <a href="https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c/application"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 34d |
 | <strong>Further Early Career Opportunities</strong> | Graduate Program: Entry Level Developer 2027 | Dallas, TX | - | <a href="https://job-boards.greenhouse.io/furtherearlycareer/jobs/8906198002"><img src="https://img.shields.io/badge/Apply-2563EB?style=flat-square" alt="Apply"></a> | 40d |
